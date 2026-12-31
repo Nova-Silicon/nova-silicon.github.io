@@ -72,3 +72,14 @@ html[lang="zh-CN"] body{font-family:"Nova Chinese",var(--sans)}
 :root:fullscreen #layout-dialog{inset:0;width:100vw;height:100dvh;border:0}
 @media(max-width:600px){#layout-dialog{inset:6px;width:calc(100vw - 12px);height:calc(100dvh - 12px)}#layout-dialog .dialog-head{padding:9px 10px;gap:10px}#layout-dialog .dialog-head h2{font-size:15px}.dialog-actions{gap:4px}.viewer-action{font-size:9px;padding-inline:6px}#layout-dialog .dialog-hint,#layout-dialog .dialog-note{font-size:9px;padding-inline:10px}}
 @media(max-height:500px){#layout-dialog .dialog-head{padding-block:6px}#layout-dialog .dialog-head .mono{display:none}#layout-dialog .dialog-head h2{font-size:15px}#layout-dialog .dialog-note{display:none}#layout-dialog .dialog-hint{font-size:9px;padding:4px 12px}}
+
+/* Netlist2sch / GUARD live tool links */
+.system-vega .system-foot{flex-wrap:wrap}
+.system-tool-link{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--blue);white-space:nowrap}
+.system-tool-link:hover{color:var(--ink)}
+.system-tool-link>span:last-child{font-size:15px;line-height:1}
+.research-image.schematic-image{background:#f3f5f8}
+.research-image.schematic-image>img{max-width:94%;max-height:285px;margin-bottom:24px}
+.research-primary-link{color:var(--blue)}
+.research-primary-link:hover{color:var(--ink)}
+@media(max-width:430px){.footer-links{max-width:170px}}
